@@ -1,0 +1,29 @@
+#include<iostream>
+using namespace std;
+int main() {
+    int grade;
+    cin >> grade;
+    switch (grade/10) {
+        case 10:
+        case 9:
+            cout << "A";
+            break;
+        case 8:
+            cout << "B";
+            break;
+        case 7:
+            cout << "C";
+            break;
+        case 6:
+            cout << "D";
+            break;
+        default:
+            if (grade>=0)
+                cout << "F";
+            else {
+                cout << "Grade should be between 0 to 100" << endl;
+            }
+
+    }
+    return 0;
+}
